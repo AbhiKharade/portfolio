@@ -129,16 +129,16 @@ export const projects = [
   },
   {
     id: 2,
-    title: "Titanic Survival Prediction",
-    description: "A machine learning classification model to predict passenger survival on the Titanic based on passenger data like age, sex, and ticket class.",
-    image: "https://images.unsplash.com/photo-1512403754473-27835f7b9984?auto=format&fit=crop&q=80&w=1000",
-    tech: ["Python", "Scikit-Learn", "Pandas", "Seaborn"],
+    title: "DataStruct: AI-Driven Database Construction",
+    description: "An AI-driven pipeline that converts unstructured documents (PDF, DOCX, images, text) into relational PostgreSQL schemas using OCR, document parsers, and an LLM.",
+    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=80&w=1000",
+    tech: ["FastAPI", "React", "PostgreSQL", "SQLAlchemy", "PaddleOCR", "LLM", "RAG"],
     features: [
-      "Exploratory Data Analysis (EDA)",
-      "Feature Engineering",
-      "Classification Algorithms"
+      "Unstructured Document to PostgreSQL Schema Pipeline",
+      "Human-in-the-Loop RAG Feedback System",
+      "Mermaid.js ER-Diagram Visualization & OTP Auth"
     ],
-    github: "https://github.com/AbhiKharade/titanic_survial_prediction_model",
+    github: "https://github.com/AbhiKharade/DataStruct",
     live: "#",
     caseStudy: "#"
   },
@@ -159,17 +159,17 @@ export const projects = [
   },
   {
     id: 4,
-    title: "Movie Rating Prediction",
-    description: "A machine learning model that predicts movie ratings based on user reviews, genre, cast, and other metadata.",
-    image: "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&q=80&w=1000",
-    tech: ["Python", "Scikit-Learn", "Pandas", "NLP"],
+    title: "NDataSolution: Live Class & Course Management Platform",
+    description: "A full-stack course, cohort, and live-class management platform featuring role-based dashboards, time-gated Google Meet sessions, and secure Cloudflare R2 content delivery.",
+    image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=1000",
+    tech: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "NextAuth.js", "Cloudflare R2", "Tailwind CSS"],
     features: [
-      "Data Preprocessing & EDA",
-      "Sentiment Analysis of Reviews",
-      "Regression Modeling"
+      "Role-Based Student & Admin Dashboards",
+      "Time-Gated Google Meet Classes & .ics Invites",
+      "Cloudflare R2 Presigned Delivery & Audit Logging"
     ],
-    github: "https://github.com/AbhiKharade/MOVIE_RATING_PREDICTION_WITH_PYTHON",
-    live: "#",
+    github: "#",
+    live: "https://www.ndatasolution.in",
     caseStudy: "#"
   }
 ];

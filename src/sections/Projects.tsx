@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Github } from 'lucide-react';
+import { ExternalLink, Github } from 'lucide-react';
 import SectionHeading from '../components/SectionHeading';
 import { projects } from '../data/portfolioData';
 import TiltCard from '../components/TiltCard';
@@ -58,9 +58,16 @@ export default function Projects() {
 
                   {/* Links */}
                   <div className="flex flex-wrap gap-4 mt-auto">
-                    <a href={project.github} target="_blank" rel="noopener noreferrer" className="flex items-center text-sm font-medium text-gray-300 hover:text-white transition-colors">
-                      <Github size={16} className="mr-1.5" /> Code
-                    </a>
+                    {project.github && project.github !== '#' && (
+                      <a href={project.github} target="_blank" rel="noopener noreferrer" className="flex items-center text-sm font-medium text-gray-300 hover:text-white transition-colors">
+                        <Github size={16} className="mr-1.5" /> Code
+                      </a>
+                    )}
+                    {project.live && project.live !== '#' && (
+                      <a href={project.live} target="_blank" rel="noopener noreferrer" className="flex items-center text-sm font-medium text-primary hover:text-accent-cyan transition-colors">
+                        <ExternalLink size={16} className="mr-1.5" /> Live Website
+                      </a>
+                    )}
                   </div>
                 </div>
               </TiltCard>
