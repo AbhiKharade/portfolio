@@ -114,16 +114,16 @@ export const skillCategories = [
 export const projects = [
   {
     id: 1,
-    title: "Face Recognition Attendance System",
-    description: "An automated attendance system using facial recognition technology to stream-line classroom and office attendance tracking.",
-    image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&q=80&w=1000",
-    tech: ["Python", "OpenCV", "Face Recognition", "Tkinter"],
+    title: "RAG",
+    description: "A Retrieval-Augmented Generation (RAG) system that combines semantic vector search with large language models to deliver accurate, context-aware answers grounded in custom documents.",
+    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=1000",
+    tech: ["Python", "LangChain", "Vector DB", "LLM"],
     features: [
-      "Real-time Face Recognition",
-      "QR Scanner Integration",
-      "Automated Attendance Logging"
+      "Document Ingestion & Chunking",
+      "Semantic Vector Retrieval",
+      "Context-Grounded LLM Responses"
     ],
-    github: "https://github.com/AbhiKharade/face_attendence",
+    github: "https://github.com/AbhiKharade/RAG",
     live: "#",
     caseStudy: "#"
   },
@@ -223,6 +223,14 @@ export const certifications = [
     date: "Recent",
     image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=1000",
     link: "/dbms_certificate.pdf"
+  },
+  {
+    id: 3,
+    name: "Introduction to Machine Learning",
+    issuer: "IIT Kharagpur",
+    date: "Jul-Sep 2026",
+    image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&q=80&w=1000",
+    link: "/introduction%20to%20ML.pdf"
   }
 ];
 
